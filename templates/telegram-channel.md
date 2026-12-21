@@ -14,12 +14,12 @@ Replace `[опыт]` / `[experience]` with your real number before forwarding.
 
 ```markdown
 **vrosk** — сайты, боты, API, парсеры и скрипты автоматизации.
-Опыт: [опыт]. Основной стек: Python, TypeScript, Bun, Hono, Next.js, SQL, Linux, Docker / Podman.
-Изучаю AI, C, Rust и реверс-инжиниринг.
+Опыт: [опыт]. Стек: Python (aiogram, Telethon, FastAPI), TypeScript (Bun, Hono, Next.js), PostgreSQL / SQLite, Linux, Docker / Podman.
+Изучаю AI, C, Rust (tokio, axum) и реверс-инжиниринг.
 
 Websites, Telegram bots, REST APIs, parsers, and automation scripts.
-Experience: [experience]. Stack: Python, TypeScript, Bun, Hono, Next.js, SQL, Linux, Docker / Podman.
-Exploring AI, C, Rust, and reverse engineering.
+Experience: [experience]. Stack: Python (aiogram, Telethon, FastAPI), TypeScript (Bun, Hono, Next.js), PostgreSQL / SQLite, Linux, Docker / Podman.
+Exploring AI, C, Rust (tokio, axum), and reverse engineering.
 
 [Portfolio](https://vrosk-z.github.io/) · [GitHub](https://github.com/vrosk-z) · [Lolz](https://lolz.team/members/11150239/) · [Telegram](https://t.me/vrosk)
 ```

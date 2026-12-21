@@ -1,6 +1,6 @@
 # vrosk
 
-Backend and web developer working with **Python**, **TypeScript**, **Bun**, **SQL**, and **Linux**. Exploring **AI**, **C**, **Rust**, and **reverse engineering**.
+Backend and web developer working with **Python** (aiogram, Telethon, FastAPI), **TypeScript** (Bun, Hono, Next.js), **PostgreSQL / SQLite**, **Linux**, and **Docker / Podman**. Exploring **AI**, **C**, **Rust**, and **reverse engineering**.
 
 I build websites, Telegram bots, REST APIs, parsers, scrapers, and automation scripts. Public repositories are licensed under MIT.
 
