@@ -7,7 +7,7 @@
 - **Website:** `https://vrosk-z.github.io/`
 - **Social / Contact:** `https://t.me/vrosk`
 
-## `maralys-meta-demo` repo settings
+## `nometa` repo settings
 
 - **Description:** `DEMO (built earlier with AI): inspect, edit, and clean file metadata entirely in your browser`
 - **Topics:** `typescript`, `nextjs`, `react`, `exif`, `metadata`, `privacy`, `pdf`, `docx`, `web-workers`, `docker`
@@ -20,7 +20,7 @@
 - EN / RU localization with persistence and browser auto-detect
 - Responsive layout down to small phone widths
 - Subtle live site age line computed from a real ISO creation date (e.g. `Built this site 0 months and 1 day ago · Find me on Telegram`)
-- Real showcase entries: `maralys-meta-demo` (marked DEMO + AI-assisted), legal service demo (once confirmed & sanitized), plus room for future parsers, scrapers, and CLI tools
+- Real showcase entries: `nometa` (NoMeta by vrosk), legal service demo (once confirmed & sanitized), plus room for future parsers, scrapers, and CLI tools
 - GitHub Actions CI/CD workflow for GitHub Pages (typecheck, lint, test, build, deploy)
 
 ## Pending inputs needed before publishing

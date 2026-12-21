@@ -3,7 +3,7 @@
 Ready-to-upload images live in `media/`:
 - `media/avatar-vrosk.png` (`1024x1024` Warm Atelier avatar, pure `#151311` background)
 - `media/banner-vrosk.png` (`1600x900` Warm Atelier banner for the pinned intro post)
-- `media/maralys-en-dark.png` & `media/maralys-ru-light.png`
+- `media/nometa-en-dark.png` & `media/nometa-ru-light.png`
 - `media/argument-en-dark.png` & `media/argument-ru-light.png`
 
 Convention for showcase screenshots: **English in dark mode** + **Russian in light mode**.
@@ -24,17 +24,16 @@ Exploring AI, C, Rust (tokio, axum), and reverse engineering.
 [Portfolio](https://vrosk-z.github.io/) · [GitHub](https://github.com/vrosk-z) · [Lolz](https://lolz.team/members/11150239/) · [Telegram](https://t.me/vrosk)
 ```
 
-## 2. Post 1 — Maralys Meta (attach `maralys-en-dark.png` + `maralys-ru-light.png`)
+## 2. Post 1 — NoMeta by vrosk (attach `nometa-en-dark.png` + `nometa-ru-light.png`)
 
 ```markdown
-**Maralys Meta** · _демо · MIT_
+**NoMeta** · _демо · MIT_
 
 Просмотр, редактирование и очистка метаданных в JPEG, PNG, WebP, PDF и DOCX прямо в браузере (Web Workers, файлы не загружаются на сервер). Офлайн-карта GPS, квитанция «до / после», EN / RU, тёмная и светлая темы, REST API и Docker.
 
 **Стек:** `TypeScript · Next.js 16 · React 19 · Web Workers · Vitest · Docker`
-_Прошлое демо, созданное с помощью AI. Интерфейс обновлён._
 
-[Демо](https://meta.xook.duckdns.org) · [GitHub](https://github.com/vrosk-z/maralys-meta-demo)
+[Демо](https://meta.xook.duckdns.org) · [GitHub](https://github.com/vrosk-z/nometa)
 ```
 
 ## 3. Post 2 — Аргумент / Argument Law (attach `argument-en-dark.png` + `argument-ru-light.png`)
