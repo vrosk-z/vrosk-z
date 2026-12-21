@@ -1,21 +1,39 @@
 # Telegram Showcase Channel Templates (`@vrosk_z`)
 
-Fresh screenshots ready to upload live in `media/`:
+Ready-to-upload images live in `media/`:
+- `media/banner-vrosk.png` (`1600x900` Warm Atelier banner for the pinned intro post)
 - `media/maralys-ru-dark.png` & `media/maralys-ru-light.png`
 - `media/argument-ru-dark.png` & `media/argument-ru-light.png`
 
-## 1. Pinned first message
+## 1. Pinned first message (attach `media/banner-vrosk.png`)
 
 ```text
 vrosk — сайты, Telegram-боты, API, парсеры и утилиты.
 
+Стек: Python, TypeScript, Bun, Hono, Next.js, SQL, Linux, Docker / Podman. Изучаю Rust, CLI-инструменты и реверс-инжиниринг.
+Направления: веб-сайты и SSR, боты и автоматизация, REST API, парсеры и скраперы.
+
 Ссылки:
 • Портфолио: https://vrosk-z.github.io/
 • GitHub: https://github.com/vrosk-z
-• Профиль Lolz: https://lolz.team/members/11150239/
-• Написать / заказать: @vrosk
+• Lolz: https://lolz.team/members/11150239/
+• Написать / заказать: https://t.me/vrosk
 
-Ниже — кейсы и демо-работы. У каждого поста указан формат (коммерческий, пет-проект или демо), стек и лицензия.
+Живые демо:
+• Maralys Meta (метаданные): https://meta.xook.duckdns.org
+• Аргумент (SSR-сайт): https://law.xook.duckdns.org
+
+—
+
+vrosk — websites, Telegram bots, REST APIs, parsers, and small tools.
+
+Stack: Python, TypeScript, Bun, Hono, Next.js, SQL, Linux, Docker / Podman. Learning Rust, CLI tooling, and reverse engineering.
+Focus: websites & SSR apps, bots & automation, REST APIs, parsers & scrapers.
+
+Portfolio: https://vrosk-z.github.io/
+GitHub: https://github.com/vrosk-z
+Lolz: https://lolz.team/members/11150239/
+Contact: https://t.me/vrosk
 ```
 
 ## 2. Post 1 — Maralys Meta (attach `maralys-ru-dark.png` + `maralys-ru-light.png`)
@@ -50,7 +68,7 @@ Maralys Meta — демо · MIT
 • валидация форм на клиенте и сервере через Zod;
 • EN / RU, светлая и тёмная темы, мобильное меню.
 
-Стек: Bun, Hono, SQLite, Zod, Argon2id
+Стек: Bun, Hono, SQLite, Zod, Argon2id, Podman
 Важно: все данные на сайте вымышленные. Прошлое демо, созданное с помощью AI.
 
 Демо: https://law.xook.duckdns.org
