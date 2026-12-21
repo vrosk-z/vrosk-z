@@ -10,8 +10,8 @@ Ready-to-upload images live in `media/`:
 ```text
 vrosk — сайты, Telegram-боты, API, парсеры и утилиты.
 
-Стек: Python, TypeScript, Bun, Hono, Next.js, SQL, Linux, Docker / Podman. Изучаю Rust, CLI-инструменты и реверс-инжиниринг.
-Направления: веб-сайты и SSR, боты и автоматизация, REST API, парсеры и скраперы.
+Стек: Python, TypeScript, Bun, Hono, Next.js, SQL, Linux, CLI, Docker / Podman. Изучаю Rust и реверс-инжиниринг.
+Направления: веб-сайты и SSR, боты и автоматизация, REST API, парсеры, скраперы и CLI-утилиты.
 
 Ссылки:
 • Портфолио: https://vrosk-z.github.io/
@@ -20,15 +20,15 @@ vrosk — сайты, Telegram-боты, API, парсеры и утилиты.
 • Написать / заказать: https://t.me/vrosk
 
 Живые демо:
-• Maralys Meta (метаданные): https://meta.xook.duckdns.org
-• Аргумент (SSR-сайт): https://law.xook.duckdns.org
+• Maralys Meta: https://meta.xook.duckdns.org
+• Аргумент: https://law.xook.duckdns.org
 
 —
 
-vrosk — websites, Telegram bots, REST APIs, parsers, and small tools.
+vrosk — websites, Telegram bots, REST APIs, parsers, and CLI tools.
 
-Stack: Python, TypeScript, Bun, Hono, Next.js, SQL, Linux, Docker / Podman. Learning Rust, CLI tooling, and reverse engineering.
-Focus: websites & SSR apps, bots & automation, REST APIs, parsers & scrapers.
+Stack: Python, TypeScript, Bun, Hono, Next.js, SQL, Linux, CLI, Docker / Podman. Learning Rust and reverse engineering.
+Focus: websites & SSR apps, bots & automation, REST APIs, parsers, scrapers & CLI utilities.
 
 Portfolio: https://vrosk-z.github.io/
 GitHub: https://github.com/vrosk-z
