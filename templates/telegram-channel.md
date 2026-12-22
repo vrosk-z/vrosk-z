@@ -1,4 +1,4 @@
-# Telegram Showcase Channel Templates (`@vrosk_z`)
+# Telegram Showcase Post Templates
 
 Ready-to-upload images live in `media/`:
 - `media/avatar-vrosk.png` (`1024x1024` Warm Atelier avatar, pure `#151311` background)
@@ -10,15 +10,13 @@ Convention for showcase screenshots: **English in dark mode** + **Russian in lig
 
 ## 1. Pinned first message (attach `media/banner-vrosk.png`)
 
-Replace `[опыт]` / `[experience]` with your real number before forwarding.
-
 ```markdown
 **vrosk** — сайты, боты, API, парсеры и скрипты автоматизации.
-Опыт: [опыт]. Стек: Python (aiogram, Telethon, FastAPI), TypeScript (Bun, Hono, Next.js), PostgreSQL / SQLite, Linux, Docker / Podman.
+Опыт: с 2022 года. Стек: Python (aiogram, Telethon, FastAPI), TypeScript (Bun, Hono, Next.js), PostgreSQL / SQLite, Linux, Docker / Podman.
 Изучаю AI, C, Rust (tokio, axum) и реверс-инжиниринг.
 
 Websites, Telegram bots, REST APIs, parsers, and automation scripts.
-Experience: [experience]. Stack: Python (aiogram, Telethon, FastAPI), TypeScript (Bun, Hono, Next.js), PostgreSQL / SQLite, Linux, Docker / Podman.
+Experience: since 2022. Stack: Python (aiogram, Telethon, FastAPI), TypeScript (Bun, Hono, Next.js), PostgreSQL / SQLite, Linux, Docker / Podman.
 Exploring AI, C, Rust (tokio, axum), and reverse engineering.
 
 [Portfolio](https://vrosk-z.github.io/) · [GitHub](https://github.com/vrosk-z) · [Lolz](https://lolz.team/members/11150239/) · [Telegram](https://t.me/vrosk)

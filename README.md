@@ -22,7 +22,6 @@ I use AI tools for boilerplate and prototyping; architecture, code review, types
 
 - Site: [vrosk-z.github.io](https://vrosk-z.github.io/)
 - Telegram: [t.me/vrosk](https://t.me/vrosk)
-- Dev & demos channel: [t.me/vrosk_z](https://t.me/vrosk_z)
 - Lolz: [lolz.team/members/11150239](https://lolz.team/members/11150239/)
 
 Public repositories are licensed under MIT.
