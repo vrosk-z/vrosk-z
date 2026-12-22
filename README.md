@@ -10,14 +10,6 @@ I use AI tools for boilerplate and prototyping; architecture, code review, types
 - **Bots & automation:** Python, aiogram, Telethon, Patchright, Camoufox, Playwright, Rust (learning / bots)
 - **Data & infra:** PostgreSQL, SQLite, Linux, systemd, Docker, Podman, Caddy, GitHub Actions
 
-## Public demos
-
-| Project | Live | Code | What it is |
-| --- | --- | --- | --- |
-| **NoMeta by vrosk** | [meta.xook.duckdns.org](https://meta.xook.duckdns.org) | [nometa](https://github.com/vrosk-z/nometa) | Inspect, edit, and clean JPEG/PNG/WebP/PDF/DOCX metadata in the browser via Web Workers, with offline GPS map, before/after diff receipts, RU/EN, dark/light themes, and a stateless REST API. Earlier AI-assisted demo; UI refreshed, 229 tests. |
-| **Argument Law** | [law.xook.duckdns.org](https://law.xook.duckdns.org) | [argument-law-demo](https://github.com/vrosk-z/argument-law-demo) | Multipage SSR site for a fictional law practice (Bun, Hono, SQLite, Zod, Argon2id, Podman) with forms, auth cabinet, RU/EN, dark/light themes, and 53 tests. Earlier AI-assisted demo on synthetic data. |
-| **Portfolio** | [vrosk-z.github.io](https://vrosk-z.github.io/) | [vrosk-z.github.io](https://github.com/vrosk-z/vrosk-z.github.io) | Zero-framework TypeScript/Bun portfolio with OS theme adaptation, 4-variant screenshots, WCAG AA checks, and GitHub Pages CI/CD. |
-
 ## Links
 
 - Site: [vrosk-z.github.io](https://vrosk-z.github.io/)

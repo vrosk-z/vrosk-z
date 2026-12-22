@@ -27,7 +27,7 @@ Exploring AI, C, Rust (tokio, axum), and reverse engineering.
 ```markdown
 **NoMeta** · _демо · MIT_
 
-Просмотр, редактирование и очистка метаданных в JPEG, PNG, WebP, PDF и DOCX прямо в браузере (Web Workers, файлы не загружаются на сервер). Офлайн-карта GPS, квитанция «до / после», EN / RU, тёмная и светлая темы, REST API и Docker.
+Просмотр, редактирование и очистка метаданных в JPEG, PNG, WebP, PDF и DOCX прямо в браузере (Web Workers, файлы не загружаются на сервер). Офлайн-карта GPS, квитанция «до / после», REST API и Docker. i18n ru/en, theme light/dark.
 
 **Стек:** `TypeScript · Next.js 16 · React 19 · Web Workers · Vitest · Docker`
 
@@ -39,9 +39,9 @@ Exploring AI, C, Rust (tokio, axum), and reverse engineering.
 ```markdown
 **Аргумент** · _демо · MIT_
 
-Многостраничный SSR-сайт вымышленной юридической компании: каталог услуг, цены, юристы, FAQ, формы заявок и личный кабинет с сессиями (Argon2id + SQLite). EN / RU, тёмная и светлая темы.
+Многостраничный SSR-сайт вымышленной юридической компании: каталог услуг, цены, юристы, FAQ, формы заявок и личный кабинет. i18n ru/en, theme light/dark.
 
-**Стек:** `Bun · Hono · SQLite · Zod · Argon2id · Podman`
+**Стек:** `Bun · Hono · SQLite · Zod · Podman`
 _Все данные вымышленные. Прошлое демо, созданное с помощью AI._
 
 [Демо](https://law.xook.duckdns.org) · [GitHub](https://github.com/vrosk-z/argument-law-demo)
