@@ -12,7 +12,7 @@ I use AI tools for boilerplate and prototyping; architecture, code review, types
 
 ## Links
 
-- Site: [vrosk-z.github.io](https://vrosk-z.github.io/) (EN/RU, three color themes: blue default, orange, green)
+- Site: [vrosk-z.github.io](https://vrosk-z.github.io/)
 - Telegram: [t.me/vrosk](https://t.me/vrosk)
 - Lolz: [lolz.team/members/11150239](https://lolz.team/members/11150239/)
 
