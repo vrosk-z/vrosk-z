@@ -1,6 +1,6 @@
 # vrosk
 
-Fullstack and automation developer working with **Python** and **TypeScript** since 2022. I build websites, REST APIs, Telegram bots, parsers, and automation scripts.
+Fullstack and automation developer working with **Python** and **TypeScript** since 2024. I build websites, REST APIs, Telegram bots, parsers, and automation scripts.
 
 I use AI tools for boilerplate and prototyping; architecture, code review, types, and tests stay manual. Currently learning Rust.
 
